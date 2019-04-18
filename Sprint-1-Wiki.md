@@ -13,4 +13,3 @@ Our team goal is to modify the augur project to add additional functionality and
 * Edward "Jay" Toebben 
 * Geleck Wangyal
 * Brendan Thompson
-
