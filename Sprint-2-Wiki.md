@@ -9,6 +9,10 @@ Our team goal is to modify the augur project to add additional functionality and
 
 ## Design Documentation:
 [design-documentation.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint2/design-documentation.md)
+
+## Backlog and General Design
+[Backlog-General-Design.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint2/Backlog-General-Design.md)
+
 ## Contributors:
 * Edward "Jay" Toebben 
 * Geleck Wangyal
