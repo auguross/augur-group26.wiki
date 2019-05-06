@@ -18,6 +18,10 @@ Our team goal is to modify the augur project to add additional functionality and
 
 [https://github.com/computationalmystic/augur-group26/blob/master/Sprint3/developer-instructions.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint3/developer-instructions.md)
 
+## Readme.md
+
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint3/README.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint3/README.md)
+
 ## Contributors:
 * Edward "Jay" Toebben 
 * Geleck Wangyal
