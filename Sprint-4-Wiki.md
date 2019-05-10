@@ -8,19 +8,19 @@ Our team goal is to modify the augur project to add additional functionality and
 
 ## Files Created:
 
-[https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/CreatedFilesList.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/CreatedFilesList.md)
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/CreatedFilesList.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/CreatedFilesList.md)
 
 ## Edited Files:
 
-[https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/EditedFilesList.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/EditedFilesList.md)
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/EditedFilesList.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/EditedFilesList.md)
 
 ## Developer - Instructions
 
-[https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/developer-instructions.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/developer-instructions.md)
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/developer-instructions.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/developer-instructions.md)
 
 ## Readme.md
 
-[https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/README.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint4/README.md)
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/README.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/README.md)
 
 ## Contributors:
 * Edward "Jay" Toebben 
