@@ -18,9 +18,9 @@ Our team goal is to modify the augur project to add additional functionality and
 
 [https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/developer-instructions.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/developer-instructions.md)
 
-## Readme.md
+## Current State.md
 
-[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/README.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/README.md)
+[https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/Current_State.md](https://github.com/computationalmystic/augur-group26/blob/master/Sprint%204/Current_State.md)
 
 ## Contributors:
 * Edward "Jay" Toebben 
